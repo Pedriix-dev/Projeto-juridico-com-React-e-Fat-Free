@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  color: #222;
+}
+
+/* menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #1f3864;
+  padding: 14px 30px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: #dbe4f3;
+  text-decoration: none;
+}
+
+.menu a.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid #fff;
+}
+
+.menu .logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 20px;
+}
+
+.menu .usuario {
+  margin-left: auto;
+  color: #dbe4f3;
+}
+
+.conteudo {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  color: #1f3864;
+}
+
+/* login */
+.tela-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1f3864;
+}
+
+.caixa-login {
+  background: #fff;
+  padding: 35px;
+  border-radius: 8px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+}
+
+.caixa-login h1 {
+  margin: 0 0 5px;
+  color: #1f3864;
+  font-size: 24px;
+}
+
+.caixa-login label {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* formularios */
+input, select, textarea {
+  padding: 9px;
+  border: 1px solid #c5cbd3;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.formulario {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.formulario h3 {
+  width: 100%;
+  margin: 0 0 5px;
+}
+
+.formulario input, .formulario select {
+  flex: 1 1 200px;
+}
+
+.formulario textarea {
+  width: 100%;
+  min-height: 60px;
+}
+
+.checkboxes {
+  width: 100%;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.botoes {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+
+/* botoes */
+button {
+  background: #2e75b6;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.caixa-login button {
+  margin-top: 20px;
+}
+
+.btn-cinza {
+  background: #8a929c;
+}
+
+.btn-vermelho {
+  background: #c0392b;
+}
+
+.btn-pequeno {
+  padding: 5px 10px;
+  margin-right: 5px;
+  font-size: 13px;
+}
+
+.btn-sair {
+  background: #c0392b;
+  padding: 6px 14px;
+}
+
+/* tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: #1f3864;
+  color: #fff;
+  text-align: left;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e3e6ea;
+}
+
+/* mensagens */
+.mensagem {
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.sucesso {
+  background: #d4edda;
+  color: #155724;
+}
+
+.erro {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* cards do inicio */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #1f3864;
+  font-size: 20px;
+  font-weight: bold;
+  flex: 1 1 200px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  background: #e8eef8;
+}
+
+td:last-child {
+  white-space: nowrap;
+}
+
+.link-login {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.link-login a {
+  color: #2e75b6;
+}

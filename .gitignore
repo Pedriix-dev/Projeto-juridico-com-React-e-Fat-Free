@@ -1,0 +1,11 @@
+# arquivo com a senha do banco, nunca subir
+Back-End/env.php
+
+# dependencias, cada um instala na sua maquina
+Back-End/vendor/
+Front-End/node_modules/
+
+# build do React
+Front-End/dist/
+
+*.zip
