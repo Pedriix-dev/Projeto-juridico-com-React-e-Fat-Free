@@ -2,7 +2,6 @@
 
 Sistema web para escritórios de advocacia, com **front-end em React** e **API REST em PHP com o Fat-Free Framework**. O sistema permite gerenciar clientes, advogados, processos e audiências, com login por token.
 
-Projeto feito em dupla, na disciplina de desenvolvimento de APIs
 
 ## 🛠️ Tecnologias
 
